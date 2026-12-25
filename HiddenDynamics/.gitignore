@@ -1,0 +1,14 @@
+# Local upstream source materials and private inputs
+SBERClientAnomalies-main/
+topology_influences_on_disease_spread-main/
+data/
+private/
+*.zip
+*.parquet
+*.xlsx
+*.csv
+*.log
+results/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
