@@ -1,0 +1,8 @@
+private/
+*.parquet
+*.csv
+*.zip
+*.log
+__pycache__/
+.ipynb_checkpoints/
+.venv/
